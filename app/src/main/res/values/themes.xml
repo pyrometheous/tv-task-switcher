@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme, used by SettingsActivity. Built on the
+         platform Material theme rather than AppCompat, since this app has
+         no need for AppCompat's compatibility shims/toolbar and avoids the
+         extra dependency entirely for a smaller APK. -->
+    <style name="Theme.TvTaskSwitcher" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/background_dark</item>
+        <item name="android:colorAccent">@color/accent_blue</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+    </style>
+
+    <!--
+      MainActivity theme: translucent so the switcher renders as a fast,
+      dim overlay above whatever app was already showing, with no window
+      transition animation (instant open/close is a hard performance
+      requirement).
+    -->
+    <style name="Theme.TvTaskSwitcher.Switcher" parent="Theme.TvTaskSwitcher">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@color/scrim</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowDisablePreview">true</item>
+    </style>
+
+    <style name="TvText" parent="@android:style/TextAppearance" />
+
+    <style name="TvText.Title">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">@dimen/text_size_title</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="TvText.Subtitle">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">@dimen/text_size_subtitle</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="TvText.Header">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">@dimen/text_size_header</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Simple "settings sliders" glyph (three tracks + staggered handles),
+     built entirely from rectangles to avoid arc-path syntax risk - see
+     ic_placeholder.xml for the same convention. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorAccent">
+    <path
+        android:fillColor="@android:color/white"
+        android:fillAlpha="0.5"
+        android:pathData="M3,6.5h18v1.2h-18z" />
+    <path
+        android:fillColor="@android:color/white"
+        android:fillAlpha="0.5"
+        android:pathData="M3,11.4h18v1.2h-18z" />
+    <path
+        android:fillColor="@android:color/white"
+        android:fillAlpha="0.5"
+        android:pathData="M3,16.3h18v1.2h-18z" />
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M13.5,4.5h3v3h-3z" />
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M7.5,9.4h3v3h-3z" />
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M15.5,14.3h3v3h-3z" />
+</vector>

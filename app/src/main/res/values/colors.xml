@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_dark">#121212</color>
+    <color name="surface_dark">#1E1E1E</color>
+    <color name="card_background">#2A2A2A</color>
+    <color name="scrim">#CC0A0A0A</color>
+
+    <color name="accent_blue">#4FC3F7</color>
+    <color name="focus_glow">#804FC3F7</color>
+
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#B3FFFFFF</color>
+
+    <color name="running_indicator">#4CAF50</color>
+    <color name="pinned_indicator">#FFC107</color>
+    <color name="hidden_indicator">#757575</color>
+
+    <color name="danger">#E53935</color>
+</resources>

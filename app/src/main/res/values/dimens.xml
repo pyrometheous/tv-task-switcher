@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Card sizes (width x height), keyed off the "Card size" setting. -->
+    <dimen name="card_width_small">120dp</dimen>
+    <dimen name="card_height_small">120dp</dimen>
+    <dimen name="card_width_medium">160dp</dimen>
+    <dimen name="card_height_medium">160dp</dimen>
+    <dimen name="card_width_large">200dp</dimen>
+    <dimen name="card_height_large">200dp</dimen>
+
+    <dimen name="card_icon_size_small">56dp</dimen>
+    <dimen name="card_icon_size_medium">72dp</dimen>
+    <dimen name="card_icon_size_large">96dp</dimen>
+
+    <dimen name="card_spacing">16dp</dimen>
+    <dimen name="card_corner_radius">12dp</dimen>
+    <dimen name="card_focus_elevation">12dp</dimen>
+    <dimen name="card_focus_scale_padding">8dp</dimen>
+
+    <dimen name="carousel_padding_horizontal">48dp</dimen>
+    <dimen name="text_size_title">14sp</dimen>
+    <dimen name="text_size_subtitle">11sp</dimen>
+    <dimen name="text_size_header">28sp</dimen>
+
+    <dimen name="indicator_dot_size">10dp</dimen>
+    <dimen name="action_bar_height">64dp</dimen>
+</resources>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Same focus states as card_focus_animator, but instant (duration 0) for
+     when the "Animations" setting is turned off. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_focused="true">
+        <set>
+            <objectAnimator
+                android:propertyName="scaleX"
+                android:valueTo="1.08"
+                android:valueType="floatType"
+                android:duration="0" />
+            <objectAnimator
+                android:propertyName="scaleY"
+                android:valueTo="1.08"
+                android:valueType="floatType"
+                android:duration="0" />
+            <objectAnimator
+                android:propertyName="translationZ"
+                android:valueTo="@dimen/card_focus_elevation"
+                android:valueType="floatType"
+                android:duration="0" />
+        </set>
+    </item>
+    <item>
+        <set>
+            <objectAnimator
+                android:propertyName="scaleX"
+                android:valueTo="1.0"
+                android:valueType="floatType"
+                android:duration="0" />
+            <objectAnimator
+                android:propertyName="scaleY"
+                android:valueTo="1.0"
+                android:valueType="floatType"
+                android:duration="0" />
+            <objectAnimator
+                android:propertyName="translationZ"
+                android:valueTo="0"
+                android:valueType="floatType"
+                android:duration="0" />
+        </set>
+    </item>
+</selector>

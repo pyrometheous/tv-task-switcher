@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV Task Switcher</string>
+    <string name="settings_title">Task Switcher Settings</string>
+
+    <string name="task_count_format">%1$d Recent Apps</string>
+    <string name="empty_state_message">No recent apps found.\nPress F5 to refresh.</string>
+    <string name="usage_access_prompt">Grant Usage Access for better recents accuracy.</string>
+    <string name="usage_access_action">Open Settings</string>
+
+    <string name="action_launch">Launch</string>
+    <string name="action_close_task">Close Task</string>
+    <string name="action_force_stop">Force Stop</string>
+    <string name="action_app_info">App Info</string>
+    <string name="action_pin">Pin</string>
+    <string name="action_unpin">Unpin</string>
+    <string name="action_hide">Hide</string>
+
+    <string name="close_all_label">Close All</string>
+    <string name="close_selected_format">Close %1$s</string>
+
+    <string name="badge_running">Running</string>
+    <string name="badge_sleeping">Sleeping</string>
+    <string name="badge_pinned">Pinned</string>
+
+    <string name="confirm_close_all_title">Close all apps?</string>
+    <string name="confirm_close_all_message">Close every non-pinned application\'s task? This will not force-stop background processes.</string>
+    <string name="confirm_force_stop_all_title">Force stop all apps?</string>
+    <string name="confirm_force_stop_all_message">Attempt to force-stop every application except the launcher, System UI, keyboard, accessibility services, and this app. This cannot be undone.</string>
+    <string name="confirm_yes">Yes</string>
+    <string name="confirm_cancel">Cancel</string>
+
+    <string name="toast_close_failed">Couldn\'t close %1$s: %2$s</string>
+    <string name="toast_root_unavailable">Root access unavailable on this device.</string>
+    <string name="toast_launch_failed">Couldn\'t launch %1$s.</string>
+
+    <string name="search_hint">Type to search…</string>
+
+    <!-- Settings screen -->
+    <string name="settings_show_system_apps">Show system apps</string>
+    <string name="settings_hide_launcher">Hide launcher app</string>
+    <string name="settings_hide_self">Hide this app from the launcher</string>
+    <string name="settings_max_recent_apps">Maximum recent apps</string>
+    <string name="settings_card_size">Card size</string>
+    <string name="settings_animations">Animations</string>
+    <string name="settings_show_running_indicator">Show running indicator</string>
+    <string name="settings_show_timestamps">Show timestamps</string>
+    <string name="settings_debug_menu">Enable debug menu</string>
+    <string name="settings_usage_access">Usage access</string>
+    <string name="settings_shizuku">Shizuku (close/force-stop apps)</string>
+    <string name="settings_blocked_apps">Blocked apps</string>
+
+    <string name="shizuku_status_granted">Granted</string>
+    <string name="shizuku_status_grant">Grant…</string>
+    <string name="shizuku_status_not_running">Not running</string>
+    <string name="shizuku_setup_message">Install and start Shizuku (shizuku.rikka.app) to let this app actually force-stop other apps without root. Once it\'s running, come back here to grant permission.</string>
+
+    <string name="blocked_apps_title">Blocked Apps</string>
+    <string name="blocked_apps_description">Blocked apps never appear in the switcher, and are never touched by \"Close All\" or \"Force Stop All\". Use this for background utilities that should always keep running, like your launcher or Key Mapper.</string>
+    <string name="blocked_state_blocked">Blocked</string>
+    <string name="blocked_state_allowed">Allowed</string>
+</resources>
